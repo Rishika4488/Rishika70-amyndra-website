@@ -1,0 +1,6 @@
+{
+  "name": "Haldane Lab",
+  "description": "Monochrome editorial website for Haldane Lab, a computational optics and physical intelligence research laboratory in Zurich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
