@@ -39,20 +39,35 @@ export function BlogPage() {
                 rel="noopener noreferrer"
                 className="group grid grid-cols-1 items-center gap-8 border border-line bg-card p-7 transition-colors duration-150 hover:border-ink md:grid-cols-12 md:p-9"
               >
-                {post.useDascLogo && (
-                  <div className="flex items-center justify-center border border-line bg-page p-6 md:col-span-4">
-                    <BrandLogo brand="dasc" className="h-24 w-24 md:h-28 md:w-28" />
+                {(post.useDascLogo || post.coverImage) && (
+                  <div className="flex items-center justify-center overflow-hidden border border-line bg-page md:col-span-4">
+                    {post.useDascLogo ? (
+                      <div className="p-6">
+                        <BrandLogo brand="dasc" className="h-24 w-24 md:h-28 md:w-28" />
+                      </div>
+                    ) : (
+                      <img
+                        src={post.coverImage}
+                        alt={post.title}
+                        referrerPolicy="no-referrer"
+                        className="aspect-square w-full object-cover grayscale transition-transform duration-300 group-hover:scale-[1.03]"
+                      />
+                    )}
                   </div>
                 )}
 
-                <div className={post.useDascLogo ? 'md:col-span-8' : 'md:col-span-12'}>
+                <div
+                  className={
+                    post.useDascLogo || post.coverImage ? 'md:col-span-8' : 'md:col-span-12'
+                  }
+                >
                   <div className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
                     Substack · {post.author}
                   </div>
-                  <h2 className="mt-3 font-mono text-2xl font-bold text-ink md:text-4xl">
+                  <h2 className="mt-3 font-mono text-xl font-bold leading-snug text-ink md:text-3xl">
                     {post.title}
                   </h2>
-                  <p className="mt-2 font-serif text-xl font-medium italic text-ink-secondary">
+                  <p className="mt-2.5 font-serif text-lg font-medium italic leading-relaxed text-ink-secondary">
                     {post.subtitle}
                   </p>
 

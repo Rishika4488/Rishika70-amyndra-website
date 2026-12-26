@@ -392,15 +392,15 @@ export function HomePage({onNavigate}: HomePageProps) {
       {/* ── SUBSTACK DISPATCH ── */}
       <section className="border-b border-line bg-subtle py-16 md:py-20">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-6 md:flex-row md:items-center">
-          <div>
+          <div className="max-w-2xl">
             <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-ink-muted">
-              Blog &amp; Dispatches · Substack
+              Latest Dispatch · Substack · {SUBSTACK_DISPATCHES[0].author}
             </p>
-            <h2 className="mt-2 font-mono text-2xl font-bold text-ink md:text-3xl">
-              {SUBSTACK_DISPATCHES[0].title} — {SUBSTACK_DISPATCHES[0].subtitle}
+            <h2 className="mt-2 font-mono text-xl font-bold leading-snug text-ink md:text-2xl">
+              {SUBSTACK_DISPATCHES[0].title}
             </h2>
-            <p className="mt-2 text-[15px] font-medium text-ink-secondary">
-              Latest dispatch by {SUBSTACK_DISPATCHES[0].author} on Substack.
+            <p className="mt-2 text-[15px] font-medium leading-relaxed text-ink-secondary">
+              {SUBSTACK_DISPATCHES[0].subtitle}
             </p>
           </div>
 

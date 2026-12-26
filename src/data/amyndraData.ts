@@ -26,9 +26,20 @@ export interface SubstackDispatch {
   author: string;
   url: string;
   useDascLogo?: boolean;
+  coverImage?: string;
 }
 
 export const SUBSTACK_DISPATCHES: SubstackDispatch[] = [
+  {
+    id: 'tech-giants-science-dogma',
+    title: 'Tech giants are entering into an era of “Science dogma” — A new resource for upcoming causalities',
+    subtitle:
+      'Anthropic and DeepMind, followed by OpenAI, on the commercialization of science with AI as the projected target.',
+    author: 'Rishika Rai',
+    url: 'https://rishikarai4488.substack.com/p/tech-giants-are-entering-into-an',
+    coverImage:
+      'https://substack-post-media.s3.amazonaws.com/public/images/8914e2ee-7a39-4c2e-aedf-3c09c1f1deec_1254x1254.jpeg',
+  },
   {
     id: 'dasc',
     title: 'DASC',
